@@ -1,7 +1,7 @@
 // Generado automáticamente desde fuentes oficiales de la Cámara.
 window.PROFILES = {
   "Jorge Díaz Ibarra": {
-    "officialName": "Jorge Díaz Ibarra",
+    "officialName": "JORGE ELÍAS GREGORIO DÍAZ IBARRA",
     "party": "Partido Demócrata Cristiano",
     "district": 1,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1208",
@@ -14,10 +14,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Luis Malla Valenzuela": {
-    "officialName": "Luis Malla Valenzuela",
+    "officialName": "LUIS MALLA VALENZUELA",
     "party": "Partido Liberal de Chile",
     "district": 1,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1141",
@@ -30,10 +30,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Liberal de Chile",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Stephanie Jéldrez Ortíz": {
-    "officialName": "Stephanie Jéldrez Ortiz",
+    "officialName": "STEPHANIE JÉLDREZ ORTIZ",
     "party": "Partido Republicano",
     "district": 1,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1216",
@@ -46,10 +46,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Álvaro Jofré Cáceres": {
-    "officialName": "Álvaro Jofré Cáceres",
+    "officialName": "ALVARO ARTURO JOFRÉ CACERES",
     "party": "Partido Nacional Libertario",
     "district": 2,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1215",
@@ -62,10 +62,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Carlos Carvajal Gallardo": {
-    "officialName": "Carlos Carvajal Gallardo",
+    "officialName": "CARLOS JOSÉ CARVAJAL GALLARDO",
     "party": "Independientes",
     "district": 2,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1195",
@@ -78,10 +78,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ximena Naranjo Pinto": {
-    "officialName": "Ximena Naranjo Pinto",
+    "officialName": "XIMENA ANDREA NARANJO PINTO",
     "party": "Independientes",
     "district": 2,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1231",
@@ -94,10 +94,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Carlo Arqueros Pizarro": {
-    "officialName": "Carlo Arqueros Pizarro",
+    "officialName": "CARLO ALEJANDRO ANTONIO ARQUEROS PIZARRO",
     "party": "Partido Republicano",
     "district": 3,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1187",
@@ -110,10 +110,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Fabián Ossandón Briceño": {
-    "officialName": "Fabián Ossandón Briceño",
+    "officialName": "FABIÁN MAURICIO OSSANDÓN BRICEÑO",
     "party": "Partido de la Gente",
     "district": 3,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1239",
@@ -126,10 +126,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jaime Araya Guerrero": {
-    "officialName": "Jaime Araya Guerrero",
+    "officialName": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
     "party": "Independientes",
     "district": 3,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1099",
@@ -142,10 +142,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Marcela Hernando Pérez": {
-    "officialName": "Marcela Hernando Pérez",
+    "officialName": "MARCELA HERNANDO PÉREZ",
     "party": "Partido Radical de Chile",
     "district": 3,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=986",
@@ -158,10 +158,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Radical de Chile",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Sebastián Videla Castillo": {
-    "officialName": "Sebastián Videla Castillo",
+    "officialName": "SEBASTIÁN VIDELA CASTILLO",
     "party": "Independientes",
     "district": 3,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1182",
@@ -174,10 +174,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristián Tapia Ramos": {
-    "officialName": "Cristián Tapia Ramos",
+    "officialName": "CRISTIÁN TAPIA RAMOS",
     "party": "Independientes",
     "district": 4,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1175",
@@ -190,10 +190,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ignacio Urcullú Clement-Lund": {
-    "officialName": "Ignacio Urcullú Clèment-Lund",
+    "officialName": "IGNACIO JOSÉ URCULLÚ CLÈMENT-LUND",
     "party": "Partido Republicano",
     "district": 4,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1254",
@@ -206,10 +206,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jaime Mulet Martínez": {
-    "officialName": "Jaime Mulet Martínez",
+    "officialName": "JAIME MULET MARTÍNEZ",
     "party": "Federación Regionalista Verde Social",
     "district": 4,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=872",
@@ -222,10 +222,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Federación Regionalista Verde Social",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Juan Santana Castillo": {
-    "officialName": "Juan Santana Castillo",
+    "officialName": "JUAN SANTANA CASTILLO",
     "party": "Partido Socialista",
     "district": 4,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1073",
@@ -238,10 +238,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Paula Olmos Contreras": {
-    "officialName": "Paula Olmos Contreras",
+    "officialName": "PAULA ANDREA OLMOS CONTRERAS",
     "party": "Partido de la Gente",
     "district": 4,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1236",
@@ -254,11 +254,11 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Bernardo Salinas Maya": {
-    "officialName": "Bernardo Salinas Maya",
-    "party": "Independientes",
+    "officialName": "BERNARDO ANTONIO SALINAS MAYA",
+    "party": "Partido Comunista",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1250",
     "contactUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1250",
@@ -268,12 +268,12 @@ window.PROFILES = {
     "id": 1250,
     "region": "Coquimbo",
     "caucus": "Bancada por confirmar",
-    "alignment": "no_alineado",
-    "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "alignment": "oposicion",
+    "affiliationLabel": "Partido Comunista",
+    "politicalUpdated": "2026-12-02"
   },
   "Carolina Tello Rojas": {
-    "officialName": "Carolina Tello Rojas",
+    "officialName": "CAROLINA TELLO ROJAS",
     "party": "Frente Amplio",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1177",
@@ -286,10 +286,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Daniel Manouchehri Lobos": {
-    "officialName": "Daniel Manouchehri Lobos",
+    "officialName": "DANIEL MANOUCHEHRI LOBOS",
     "party": "Partido Socialista",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1142",
@@ -302,10 +302,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Eileen Urqueta Rojas": {
-    "officialName": "Eileen Urqueta Rojas",
+    "officialName": "EILEEN PATRICIA URQUETA ROJAS",
     "party": "Partido de la Gente",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1255",
@@ -318,10 +318,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Erich Grohs Marín": {
-    "officialName": "Erich Grohs Marín",
+    "officialName": "ERICH CHRIST GROHS MARÍN",
     "party": "Partido Nacional Libertario",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1212",
@@ -334,10 +334,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Marco Sulantay Olivares": {
-    "officialName": "Marco Antonio Sulantay Olivares",
+    "officialName": "MARCO ANTONIO SULANTAY OLIVARES",
     "party": "Unión Demócrata Independiente",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1174",
@@ -350,10 +350,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Nathalie Castillo Rojas": {
-    "officialName": "Nathalie Castillo Rojas",
+    "officialName": "IRENE NATHALIE CASTILLO ROJAS",
     "party": "Partido Comunista",
     "district": 5,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1117",
@@ -366,10 +366,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Benjamín Lorca Inzunza": {
-    "officialName": "Benjamín Lorca Inzunza",
+    "officialName": "BENJAMÍN ISRAEL LORCA INZUNZA",
     "party": "Partido Republicano",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1221",
@@ -382,10 +382,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Chiara Barchiesi Chávez": {
-    "officialName": "Chiara Barchiesi Chávez",
+    "officialName": "CHIARA BARCHIESI CHÁVEZ",
     "party": "Partido Republicano",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1104",
@@ -398,10 +398,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristian Mella Andaur": {
-    "officialName": "Cristian Mella Andaur",
+    "officialName": "CRISTIAN ANDRÉS MELLA ANDAUR",
     "party": "Partido Demócrata Cristiano",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1224",
@@ -414,10 +414,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Javier Olivares Avendaño": {
-    "officialName": "Javier Olivares Avendaño",
+    "officialName": "JAVIER IGNACIO OLIVARES AVENDAÑO",
     "party": "Partido de la Gente",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1235",
@@ -430,10 +430,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Luis Pardo Sáinz": {
-    "officialName": "Luis Pardo Sáinz",
+    "officialName": "LUIS PARDO SÁINZ",
     "party": "Renovación Nacional",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1060",
@@ -446,10 +446,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "María Francisca Bello Campos": {
-    "officialName": "María Francisca Bello Campos",
+    "officialName": "MARIA FRANCISCA BELLO CAMPOS",
     "party": "Frente Amplio",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1107",
@@ -462,10 +462,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Nelson Venegas Salazar": {
-    "officialName": "Nelson Venegas Salazar",
+    "officialName": "NELSON VENEGAS SALAZAR",
     "party": "Partido Socialista",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1181",
@@ -478,10 +478,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Sofía González Cortés": {
-    "officialName": "Sofía González Cortés",
+    "officialName": "SOFÍA ALEJANDRA GONZÁLEZ CORTÉS",
     "party": "Partido Comunista",
     "district": 6,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1211",
@@ -494,10 +494,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Andrés Celis Montt": {
-    "officialName": "Andrés Celis Montt",
+    "officialName": "ANDRÉS CELIS MONTT",
     "party": "Renovación Nacional",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1021",
@@ -510,10 +510,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Hotuiti Teao Drago": {
-    "officialName": "Hotuiti Teao Drago",
+    "officialName": "HOTUITI TEAO DRAGO",
     "party": "Independientes",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1176",
@@ -526,10 +526,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jaime Bassa Mercado": {
-    "officialName": "Jaime Bassa Mercado",
+    "officialName": "JAIME ANDRÉS BASSA MERCADO",
     "party": "Frente Amplio",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1189",
@@ -542,10 +542,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jorge Brito Hasbún": {
-    "officialName": "Jorge Brito Hasbún",
+    "officialName": "JORGE BRITO HASBÚN",
     "party": "Frente Amplio",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1015",
@@ -558,10 +558,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Juan Marcelo Valenzuela Henríquez": {
-    "officialName": "Juan Marcelo Valenzuela Henríquez",
+    "officialName": "JUAN MARCELO VALENZUELA HENRIQUEZ",
     "party": "Partido de la Gente",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1259",
@@ -574,10 +574,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Luis Alberto Cuello Peña y Lillo": {
-    "officialName": "Luis Alberto Cuello Peña y Lillo",
+    "officialName": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
     "party": "Partido Comunista",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1122",
@@ -590,10 +590,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Luis Fernando Sánchez Ossa": {
-    "officialName": "Luis Sánchez Ossa",
+    "officialName": "LUIS SÁNCHEZ OSSA",
     "party": "Partido Republicano",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1170",
@@ -606,10 +606,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Sebastián Zamora Soto": {
-    "officialName": "Sebastián Zamora Soto",
+    "officialName": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
     "party": "Independientes",
     "district": 7,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1263",
@@ -622,10 +622,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Agustín Matías Romero Leiva": {
-    "officialName": "Agustín Romero Leiva",
+    "officialName": "AGUSTÍN ROMERO LEIVA",
     "party": "Partido Republicano",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1165",
@@ -638,10 +638,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristián Contreras Radovic": {
-    "officialName": "Cristian Contreras Radovic",
+    "officialName": "CRISTIAN ALEJANDRO CONTRERAS RADOVIC",
     "party": "Partido de la Gente",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1200",
@@ -654,10 +654,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Enrique Bassaletti Riess": {
-    "officialName": "Enrique Bassaletti Riess",
+    "officialName": "ENRIQUE ALEJANDRO BASSALETTI RIESS",
     "party": "Independientes",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1190",
@@ -670,10 +670,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Gustavo Gatica Villarroel": {
-    "officialName": "Gustavo Gatica Villarroel",
+    "officialName": "GUSTAVO ADOLFO GATICA VILLARROEL",
     "party": "Independientes",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1210",
@@ -686,10 +686,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Marcos Barraza Gómez": {
-    "officialName": "Marcos Barraza Gómez",
+    "officialName": "MARCOS PATRICIO BARRAZA GOMEZ",
     "party": "Partido Comunista",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1188",
@@ -702,10 +702,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Mario Olavarría Rodríguez": {
-    "officialName": "Mario Olavarría Rodríguez",
+    "officialName": "MARIO ANTONIO OLAVARRÍA RODRÍGUEZ",
     "party": "Unión Demócrata Independiente",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1234",
@@ -718,10 +718,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Pier Karlezi Hazleby": {
-    "officialName": "Pier Karlezi Hazleby",
+    "officialName": "PIER GIUSEPPE KARLEZI HAZLEBY",
     "party": "Partido Nacional Libertario",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1217",
@@ -734,10 +734,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Tatiana Urrutia Herrera": {
-    "officialName": "Tatiana Urrutia Herrera",
+    "officialName": "TATIANA KARINA URRUTIA HERRERA",
     "party": "Frente Amplio",
     "district": 8,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1256",
@@ -750,10 +750,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Boris Barrera Moreno": {
-    "officialName": "Boris Barrera Moreno",
+    "officialName": "BORIS BARRERA MORENO",
     "party": "Partido Comunista",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1012",
@@ -766,10 +766,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Carlos Cuadrado Prats": {
-    "officialName": "Carlos Cuadrado Prats",
+    "officialName": "CARLOS CÉSAR LUIS CUADRADO PRATS",
     "party": "Partido Por la Democracia",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1205",
@@ -782,10 +782,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "César Valenzuela Maass": {
-    "officialName": "César Valenzuela Maass",
+    "officialName": "CÉSAR IGNACIO VALENZUELA MAASS",
     "party": "Partido Socialista",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1260",
@@ -798,10 +798,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Guillermo Ramírez Diez": {
-    "officialName": "Guillermo Ramírez Diez",
+    "officialName": "GUILLERMO RAMÍREZ DIEZ",
     "party": "Unión Demócrata Independiente",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1065",
@@ -814,10 +814,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Javiera Rodríguez Pascual": {
-    "officialName": "Javiera Rodríguez Pascual",
+    "officialName": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
     "party": "Partido Republicano",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1247",
@@ -830,10 +830,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "José Carlos Meza Pereira": {
-    "officialName": "José Carlos Meza Pereira",
+    "officialName": "JOSE CARLOS MEZA PEREIRA",
     "party": "Partido Republicano",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1146",
@@ -846,10 +846,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Tamara Ramírez Ramírez": {
-    "officialName": "Tamara Ramírez Ramírez",
+    "officialName": "TAMARA ALEJANDRA RAMÍREZ RAMÍREZ",
     "party": "Partido de la Gente",
     "district": 9,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1243",
@@ -862,10 +862,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Emilia Schneider Videla": {
-    "officialName": "Emilia Schneider Videla",
+    "officialName": "EMILIA SCHNEIDER VIDELA",
     "party": "Frente Amplio",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1171",
@@ -878,10 +878,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Francisco Orrego Gutiérrez": {
-    "officialName": "Francisco Orrego Gutiérrez",
+    "officialName": "FRANCISCO JAVIER ORREGO GUTIÉRREZ",
     "party": "Renovación Nacional",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1237",
@@ -894,10 +894,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Gonzalo Winter Etcheberry": {
-    "officialName": "Gonzalo Winter Etcheberry",
+    "officialName": "GONZALO WINTER ETCHEBERRY",
     "party": "Frente Amplio",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1086",
@@ -910,10 +910,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Hans Marowski Cuevas": {
-    "officialName": "Hans Marowski Cuevas",
+    "officialName": "HANS ALBERTO MAROWSKI CUEVAS",
     "party": "Partido Nacional Libertario",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1223",
@@ -926,10 +926,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Irací Hassler Jacob": {
-    "officialName": "Irací Hassler Jacob",
+    "officialName": "IRACÍ LUIZA HASSLER JACOB",
     "party": "Partido Comunista",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1213",
@@ -942,10 +942,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jorge Alessandri Vergara": {
-    "officialName": "Jorge Alessandri Vergara",
+    "officialName": "JORGE ALESSANDRI VERGARA",
     "party": "Unión Demócrata Independiente",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1009",
@@ -958,10 +958,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "José Antonio Kast Adriasola": {
-    "officialName": "José Antonio Kast Adriasola",
+    "officialName": "JOSÉ ANTONIO KAST ADRIASOLA",
     "party": "Partido Republicano",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1218",
@@ -974,10 +974,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Lorena Fries Monleón": {
-    "officialName": "Lorena Fries Monleón",
+    "officialName": "LORENA FRIES MONLEÓN",
     "party": "Frente Amplio",
     "district": 10,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1127",
@@ -990,10 +990,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Catalina Del Real Mihovilovic": {
-    "officialName": "Catalina Del Real Mihovilovic",
+    "officialName": "CATALINA DEL REAL MIHOVILOVIC",
     "party": "Partido Republicano",
     "district": 11,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1025",
@@ -1006,10 +1006,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Claudia Mora Vega": {
-    "officialName": "Claudia Mora Vega",
+    "officialName": "CLAUDIA PATRICIA MORA VEGA",
     "party": "Renovación Nacional",
     "district": 11,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1227",
@@ -1022,10 +1022,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Constanza Hube Portus": {
-    "officialName": "Constanza Hube Portus",
+    "officialName": "CONSTANZA VERÓNICA HUBE PORTUS",
     "party": "Unión Demócrata Independiente",
     "district": 11,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1214",
@@ -1038,10 +1038,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Constanza Schonhaut Soto": {
-    "officialName": "Constanza Schonhaut Soto",
+    "officialName": "CONSTANZA GABRIELA SCHONHAUT SOTO",
     "party": "Frente Amplio",
     "district": 11,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1252",
@@ -1054,10 +1054,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristián Araya Lerdo de Tejada": {
-    "officialName": "Cristián Araya Lerdo de Tejada",
+    "officialName": "CRISTIÁN ARAYA LERDO DE TEJADA",
     "party": "Partido Republicano",
     "district": 11,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1100",
@@ -1070,10 +1070,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Diego Schalper Sepúlveda": {
-    "officialName": "Diego Schalper Sepúlveda",
+    "officialName": "DIEGO SCHALPER SEPÚLVEDA",
     "party": "Renovación Nacional",
     "district": 11,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1075",
@@ -1086,10 +1086,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Álvaro Carter Fernández": {
-    "officialName": "Álvaro Carter Fernández",
+    "officialName": "ÁLVARO CARTER FERNÁNDEZ",
     "party": "Partido Republicano",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1017",
@@ -1102,10 +1102,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ana María Gazmuri Vieira": {
-    "officialName": "Ana María Gazmuri Vieira",
+    "officialName": "ANA MARÍA GAZMURI VIEIRA",
     "party": "Partido Acción Humanista",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1128",
@@ -1118,10 +1118,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Acción Humanista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Daniela Serrano Salazar": {
-    "officialName": "Daniela Serrano Salazar",
+    "officialName": "DANIELA SERRANO SALAZAR",
     "party": "Partido Comunista",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1173",
@@ -1134,10 +1134,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Macarena Santelices Cañas": {
-    "officialName": "Macarena Santelices Cañas",
+    "officialName": "MACARENA EUGENIA SANTELICES CAÑAS",
     "party": "Independientes",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1251",
@@ -1150,10 +1150,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Pamela Jiles Moreno": {
-    "officialName": "Pamela Jiles Moreno",
+    "officialName": "PAMELA JILES MORENO",
     "party": "Partido de la Gente",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1039",
@@ -1166,10 +1166,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ximena Ossandón Irarrázabal": {
-    "officialName": "Ximena Ossandón Irarrázabal",
+    "officialName": "XIMENA OSSANDÓN IRARRÁZABAL",
     "party": "Renovación Nacional",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1059",
@@ -1182,10 +1182,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Zandra Parisi Fernández": {
-    "officialName": "Zandra Parisi Fernández",
+    "officialName": "ZANDRA ESTHER PARISI FERNÁNDEZ",
     "party": "Partido de la Gente",
     "district": 12,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1240",
@@ -1198,10 +1198,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Eduardo Durán Salinas": {
-    "officialName": "Eduardo Durán Salinas",
+    "officialName": "EDUARDO DURÁN SALINAS",
     "party": "Renovación Nacional",
     "district": 13,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1028",
@@ -1214,10 +1214,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Felipe Ross Correa": {
-    "officialName": "Felipe Ross Correa",
+    "officialName": "FELIPE ROSS CORREA",
     "party": "Partido Republicano",
     "district": 13,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1248",
@@ -1230,10 +1230,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Gael Yeomans Araya": {
-    "officialName": "Gael Yeomans Araya",
+    "officialName": "GAEL YEOMANS ARAYA",
     "party": "Frente Amplio",
     "district": 13,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1087",
@@ -1246,10 +1246,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Lorena Pizarro Sierra": {
-    "officialName": "Lorena Pizarro Sierra",
+    "officialName": "LORENA PIZARRO SIERRA",
     "party": "Partido Comunista",
     "district": 13,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1159",
@@ -1262,10 +1262,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Valentina Becerra Peña": {
-    "officialName": "Valentina Becerra Peña",
+    "officialName": "VALENTINA JULIET BECERRA PEÑA",
     "party": "Partido Republicano",
     "district": 13,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1191",
@@ -1278,10 +1278,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Diego Vergara Rodríguez": {
-    "officialName": "Diego Vergara Rodríguez",
+    "officialName": "DIEGO ALFONSO VERGARA RODRÍGUEZ",
     "party": "Partido Republicano",
     "district": 14,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1262",
@@ -1294,10 +1294,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ignacio Achurra Díaz": {
-    "officialName": "Ignacio Achurra Díaz",
+    "officialName": "IGNACIO JAIME ACHURRA DIAZ",
     "party": "Frente Amplio",
     "district": 14,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1186",
@@ -1310,10 +1310,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jaime Coloma Álamos": {
-    "officialName": "Jaime Coloma Álamos",
+    "officialName": "JAIME COLOMA ÁLAMOS",
     "party": "Unión Demócrata Independiente",
     "district": 14,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1199",
@@ -1326,10 +1326,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Juan Irarrázaval Rossel": {
-    "officialName": "Juan Irarrázaval Rossel",
+    "officialName": "JUAN IRARRÁZAVAL ROSSEL",
     "party": "Partido Republicano",
     "district": 14,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1133",
@@ -1342,10 +1342,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Marisela Santibáñez Novoa": {
-    "officialName": "Marisela Santibáñez Novoa",
+    "officialName": "MARISELA SANTIBÁÑEZ NOVOA",
     "party": "Independientes",
     "district": 14,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1074",
@@ -1358,10 +1358,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Raúl Leiva Carvajal": {
-    "officialName": "Raúl Leiva Carvajal",
+    "officialName": "RAÚL LEIVA CARVAJAL",
     "party": "Partido Socialista",
     "district": 14,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1044",
@@ -1374,10 +1374,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Fernando Ugarte Tejeda": {
-    "officialName": "Fernando Ugarte Tejeda",
+    "officialName": "FERNANDO UGARTE TEJEDA",
     "party": "Partido Republicano",
     "district": 15,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1253",
@@ -1390,10 +1390,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Fernando Zamorano Peralta": {
-    "officialName": "Fernando Zamorano Peralta",
+    "officialName": "FERNANDO JORGE ZAMORANO PERALTA",
     "party": "Partido Por la Democracia",
     "district": 15,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1264",
@@ -1406,10 +1406,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Natalia Romero Talguia": {
-    "officialName": "Natalia Romero Talguia",
+    "officialName": "NATALIA ANGELICA ROMERO TALGUIA",
     "party": "Independientes",
     "district": 15,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1166",
@@ -1422,10 +1422,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Raúl Soto Mardones": {
-    "officialName": "Raúl Soto Mardones",
+    "officialName": "RAÚL SOTO MARDONES",
     "party": "Partido Por la Democracia",
     "district": 15,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1077",
@@ -1438,10 +1438,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Valentina Cáceres Monsalve": {
-    "officialName": "Valentina Cáceres Monsálvez",
+    "officialName": "VALENTINA BELÉN CÁCERES MONSÁLVEZ",
     "party": "Independientes",
     "district": 15,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1207",
@@ -1454,10 +1454,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Carolina Cucumides Calderón": {
-    "officialName": "Carolina Cucumides Calderón",
+    "officialName": "CAROLINA ELSA ICELA CUCUMIDES CALDERÓN",
     "party": "Independientes",
     "district": 16,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1206",
@@ -1470,10 +1470,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Félix Bugueño Sotelo": {
-    "officialName": "Félix Bugueño Sotelo",
+    "officialName": "FELIX ELLIOT BUGUEÑO SOTELO",
     "party": "Frente Amplio",
     "district": 16,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1114",
@@ -1486,10 +1486,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ricardo Neumann Bertin": {
-    "officialName": "Ricardo Neumann Bertín",
+    "officialName": "RICARDO ANDRÉS NEUMANN BERTÍN",
     "party": "Unión Demócrata Independiente",
     "district": 16,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1233",
@@ -1502,10 +1502,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Sebastián Cristoffanini Jaraquemada": {
-    "officialName": "Sebastián Cristoffanini Jaraquemada",
+    "officialName": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
     "party": "Partido Republicano",
     "district": 16,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1203",
@@ -1518,10 +1518,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Benjamín Moreno Bascur": {
-    "officialName": "Benjamín Moreno Bascur",
+    "officialName": "BENJAMÍN MORENO BASCUR",
     "party": "Partido Republicano",
     "district": 17,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1150",
@@ -1534,7 +1534,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Germán Verdugo Soto": {
     "officialName": "Germán Verdugo Soto",
@@ -1550,10 +1550,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Guillermo Valdés Carmona": {
-    "officialName": "Guillermo Valdés Carmona",
+    "officialName": "GUILLERMO VICTORIANO VALDÉS CARMONA",
     "party": "Partido de la Gente",
     "district": 17,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1258",
@@ -1566,10 +1566,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Javier Muñoz Riquelme": {
-    "officialName": "Javier Muñoz Riquelme",
+    "officialName": "JAVIER ANTONIO MUÑOZ RIQUELME",
     "party": "Partido Demócrata Cristiano",
     "district": 17,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1229",
@@ -1582,10 +1582,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Jorge Guzmán Zepeda": {
-    "officialName": "Jorge Guzmán Zepeda",
+    "officialName": "JORGE GUZMÁN ZEPEDA",
     "party": "Evolución Política",
     "district": 17,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1132",
@@ -1598,10 +1598,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Evolución Política",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Priscilla Castillo Gerli": {
-    "officialName": "Priscilla Castillo Gerli",
+    "officialName": "PRISCILLA ELENA CASTILLO GERLI",
     "party": "Partido Demócrata Cristiano",
     "district": 17,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1196",
@@ -1614,7 +1614,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Roberto Celedón Fernández": {
     "officialName": "Roberto Celedón Fernández",
@@ -1630,10 +1630,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Consuelo Veloso Ávila": {
-    "officialName": "Consuelo Veloso Ávila",
+    "officialName": "CONSUELO VELOSO ÁVILA",
     "party": "Independientes",
     "district": 18,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1180",
@@ -1646,10 +1646,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristian Menchaca Pinochet": {
-    "officialName": "Cristian Menchaca Pinochet",
+    "officialName": "CRISTIAN ENRIQUE MENCHACA PINOCHET",
     "party": "Independientes",
     "district": 18,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1225",
@@ -1662,10 +1662,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Daniel Bustos Leal": {
-    "officialName": "Daniel Bustos Leal",
+    "officialName": "DANIEL EDUARDO BUSTOS LEAL",
     "party": "Partido Republicano",
     "district": 18,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1194",
@@ -1678,10 +1678,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Rodrigo Ramírez Parra": {
-    "officialName": "Rodrigo Ramírez Parra",
+    "officialName": "RODRIGO ALBERTO RAMÍREZ PARRA",
     "party": "Independientes",
     "district": 18,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1242",
@@ -1694,10 +1694,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Carlos Chandía Alarcón": {
-    "officialName": "Carlos Chandía Alarcón",
+    "officialName": "CARLOS LUIS CHANDÍA ALARCÓN",
     "party": "Renovación Nacional",
     "district": 19,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1197",
@@ -1710,10 +1710,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristóbal Martínez Ramírez": {
-    "officialName": "Cristóbal Martínez Ramírez",
+    "officialName": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
     "party": "Unión Demócrata Independiente",
     "district": 19,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1143",
@@ -1726,10 +1726,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Felipe Camaño Cárdenas": {
-    "officialName": "Felipe Camaño Cárdenas",
+    "officialName": "FELIPE CAMAÑO CÁRDENAS",
     "party": "Independientes",
     "district": 19,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1116",
@@ -1742,10 +1742,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Francisco Crisóstomo Llanos": {
-    "officialName": "Francisco Crisóstomo Llanos",
+    "officialName": "FRANCISCO JAVIER CRISÓSTOMO LLANOS",
     "party": "Partido Socialista",
     "district": 19,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1204",
@@ -1758,10 +1758,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Sara Concha Smith": {
-    "officialName": "Sara Concha Smith",
+    "officialName": "SARA CONCHA SMITH",
     "party": "Partido Cristiano de Chile",
     "district": 19,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1119",
@@ -1774,10 +1774,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Cristiano de Chile",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Álvaro Andrés Ortiz Vera": {
-    "officialName": "Álvaro Ortiz Vera",
+    "officialName": "ÁLVARO ÁNDRÉS ORTIZ VERA",
     "party": "Partido Demócrata Cristiano",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1238",
@@ -1790,10 +1790,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Francesca Muñoz González": {
-    "officialName": "Francesca Muñoz González",
+    "officialName": "FRANCESCA MUÑOZ GONZÁLEZ",
     "party": "Partido Cristiano de Chile",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1054",
@@ -1806,10 +1806,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Cristiano de Chile",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "José Antonio Rivas Villalobos": {
-    "officialName": "José Antonio Rivas Villalobos",
+    "officialName": "JOSÉ ANTONIO RIVAS VILLALOBOS",
     "party": "Partido Socialista",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1246",
@@ -1822,10 +1822,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Marlene Pérez Cartes": {
-    "officialName": "Marlene Pérez Cartes",
+    "officialName": "MARLENE PÉREZ CARTES",
     "party": "Independientes",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1157",
@@ -1838,10 +1838,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Patricio Briones Moller": {
-    "officialName": "Patricio Briones Moller",
+    "officialName": "PATRICIO ANTONIO BRIONES MOLLER",
     "party": "Partido de la Gente",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1193",
@@ -1854,10 +1854,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Paz Charpentier Rajcevich": {
-    "officialName": "Paz Charpentier Rajcevich",
+    "officialName": "PAZ CHARPENTIER RAJCEVICH",
     "party": "Partido Republicano",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1198",
@@ -1870,10 +1870,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Roberto Arroyo Muñoz": {
-    "officialName": "Roberto Arroyo Muñoz",
+    "officialName": "ROBERTO ARROYO MUÑOZ",
     "party": "Independientes",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1102",
@@ -1886,10 +1886,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Sergio Bobadilla Muñoz": {
-    "officialName": "Sergio Bobadilla Muñoz",
+    "officialName": "SERGIO BOBADILLA MUÑOZ",
     "party": "Unión Demócrata Independiente",
     "district": 20,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=815",
@@ -1902,10 +1902,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristóbal Urruticoechea Ríos": {
-    "officialName": "Cristóbal Urruticoechea Ríos",
+    "officialName": "CRISTÓBAL URRUTICOECHEA RÍOS",
     "party": "Partido Nacional Libertario",
     "district": 21,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1082",
@@ -1918,10 +1918,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Flor Weisse Novoa": {
-    "officialName": "Flor Weisse Novoa",
+    "officialName": "FLOR WEISSE NOVOA",
     "party": "Unión Demócrata Independiente",
     "district": 21,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1183",
@@ -1934,10 +1934,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Joanna Pérez Olea": {
-    "officialName": "Joanna Pérez Olea",
+    "officialName": "JOANNA PÉREZ OLEA",
     "party": "Partido Demócratas Chile",
     "district": 21,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1062",
@@ -1950,10 +1950,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Demócratas Chile",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Lilian Betancurt Delgado": {
-    "officialName": "Lilian Betancurt Delgado",
+    "officialName": "LILIAN ALEJANDRA BETANCURT DELGADO",
     "party": "Partido de la Gente",
     "district": 21,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1192",
@@ -1966,10 +1966,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Patricio Pinilla Valencia": {
-    "officialName": "Patricio Pinilla Valencia",
+    "officialName": "PATRICIO ALFONSO PINILLA VALENCIA",
     "party": "Partido Demócrata Cristiano",
     "district": 21,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1241",
@@ -1982,10 +1982,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Andrea Parra Sauterel": {
-    "officialName": "Andrea Parra Sauterel",
+    "officialName": "ANDREA PARRA SAUTEREL",
     "party": "Partido Por la Democracia",
     "district": 22,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1061",
@@ -1998,10 +1998,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Eduardo Cretton Rebolledo": {
-    "officialName": "Eduardo Cretton Rebolledo",
+    "officialName": "EDUARDO ANDRÉS CRETTON REBOLLEDO",
     "party": "Unión Demócrata Independiente",
     "district": 22,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1202",
@@ -2014,10 +2014,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Gloria Naveillan Arriagada": {
-    "officialName": "Gloria Naveillan Arriagada",
+    "officialName": "GLORIA NAVEILLAN ARRIAGADA",
     "party": "Partido Nacional Libertario",
     "district": 22,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1152",
@@ -2030,10 +2030,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Juan Beltrán Silva": {
-    "officialName": "Juan Carlos Beltrán Silva",
+    "officialName": "JUAN CARLOS BELTRAN SILVA",
     "party": "Renovación Nacional",
     "district": 22,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1108",
@@ -2046,10 +2046,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Cristian Neira Martínez": {
-    "officialName": "Cristian Neira Martínez",
+    "officialName": "CRISTIAN ANDRÉS NEIRA MARTÍNEZ",
     "party": "Partido Republicano",
     "district": 23,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1232",
@@ -2062,10 +2062,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Ericka Ñanco Vásquez": {
-    "officialName": "Coca Ericka Ñanco Vásquez",
+    "officialName": "COCA ERICKA ÑANCO VÁSQUEZ",
     "party": "Frente Amplio",
     "district": 23,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1153",
@@ -2078,10 +2078,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Flor Contreras Vivallo": {
-    "officialName": "Flor Contreras Vivallo",
+    "officialName": "FLOR ROSSANY CONTRERAS VIVALLO",
     "party": "Partido de la Gente",
     "district": 23,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1201",
@@ -2094,10 +2094,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "José Montalva Feuerhake": {
-    "officialName": "José Montalva Feuerhake",
+    "officialName": "JOSÉ FRANCISCO JUAN DIEGO MONTALVA FEUERHAKE",
     "party": "Independientes",
     "district": 23,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1226",
@@ -2110,10 +2110,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Stephan Schubert Rubio": {
-    "officialName": "Stephan Schubert Rubio",
+    "officialName": "STEPHAN SCHUBERT RUBIO",
     "party": "Partido Republicano",
     "district": 23,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1172",
@@ -2126,10 +2126,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Tomás Kast Sommerhoff": {
-    "officialName": "Tomás Kast Sommerhoff",
+    "officialName": "TOMÁS WALTER RAFAEL KAST SOMMERHOFF",
     "party": "Evolución Política",
     "district": 23,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1219",
@@ -2142,10 +2142,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Evolución Política",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Daniel Valenzuela Salazar": {
-    "officialName": "Daniel Valenzuela Salazar",
+    "officialName": "DANIEL ELÍAS VALENZUELA SALAZAR",
     "party": "Independientes",
     "district": 24,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1261",
@@ -2158,10 +2158,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Leandro Kunstmann Collado": {
-    "officialName": "Leandro Kunstmann Collado",
+    "officialName": "LEANDRO JORGE KUNSTMANN COLLADO",
     "party": "Partido Republicano",
     "district": 24,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1220",
@@ -2174,10 +2174,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Marcos Ilabaca Cerda": {
-    "officialName": "Marcos Ilabaca Cerda",
+    "officialName": "MARCOS ILABACA CERDA",
     "party": "Partido Socialista",
     "district": 24,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1038",
@@ -2190,10 +2190,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Matías Fernández Hartwig": {
-    "officialName": "Matías Fernández Hartwig",
+    "officialName": "MATÍAS JOSÉ FERNÁNDEZ HARTWIG",
     "party": "Frente Amplio",
     "district": 24,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1209",
@@ -2206,10 +2206,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Omar Sabat Guzmán": {
-    "officialName": "Omar Sabat Guzmán",
+    "officialName": "OMAR RASHID SABAT GUZMÁN",
     "party": "Independientes",
     "district": 24,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1249",
@@ -2222,10 +2222,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "René Manuel García García": {
-    "officialName": "René Manuel García García",
+    "officialName": "RENÉ MANUEL GARCÍA GARCÍA",
     "party": "Renovación Nacional",
     "district": 24,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=843",
@@ -2238,10 +2238,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Daniel Lilayu Vivanco": {
-    "officialName": "Daniel Lilayu Vivanco",
+    "officialName": "DANIEL LILAYU VIVANCO",
     "party": "Unión Demócrata Independiente",
     "district": 25,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1140",
@@ -2254,10 +2254,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Emilia Nuyado Ancapichún": {
-    "officialName": "Emilia Nuyado Ancapichun",
+    "officialName": "EMILIA NUYADO ANCAPICHÚN",
     "party": "Partido Socialista",
     "district": 25,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1056",
@@ -2270,10 +2270,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Héctor Barría Angulo": {
-    "officialName": "Héctor Barría Angulo",
+    "officialName": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
     "party": "Partido Demócrata Cristiano",
     "district": 25,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1105",
@@ -2286,10 +2286,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Paulina Muñoz Minte": {
-    "officialName": "Paulina Muñoz Minte",
+    "officialName": "PAULINA ANDREA MUÑOZ MINTE",
     "party": "Partido Nacional Libertario",
     "district": 25,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1228",
@@ -2302,10 +2302,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Alejandro Bernales Maldonado": {
-    "officialName": "Alejandro Bernales Maldonado",
+    "officialName": "ALEJANDRO BERNALES MALDONADO",
     "party": "Partido Liberal de Chile",
     "district": 26,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1013",
@@ -2318,10 +2318,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Liberal de Chile",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Alex Nahuelquín Nahuelquín": {
-    "officialName": "Alex Nahuelquin Nahuelquin",
+    "officialName": "ALEX MANUEL NAHUELQUIN NAHUELQUIN",
     "party": "Partido de la Gente",
     "district": 26,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1230",
@@ -2334,10 +2334,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Claudia Reyes Larenas": {
-    "officialName": "Claudia Reyes Larenas",
+    "officialName": "CLAUDIA ELENA REYES LARENAS",
     "party": "Partido Republicano",
     "district": 26,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1244",
@@ -2350,10 +2350,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Héctor Ulloa Aguilera": {
-    "officialName": "Héctor Ulloa Aguilera",
+    "officialName": "HÉCTOR ULLOA AGUILERA",
     "party": "Independientes",
     "district": 26,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1178",
@@ -2366,10 +2366,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Mauro González Villaroel": {
-    "officialName": "Mauro González Villarroel",
+    "officialName": "MAURO GONZÁLEZ VILLARROEL",
     "party": "Renovación Nacional",
     "district": 26,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1131",
@@ -2382,10 +2382,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Alejandra Valdebenito Torres": {
-    "officialName": "Alejandra Valdebenito Torres",
+    "officialName": "ALEJANDRA VALDEBENITO TORRES",
     "party": "Unión Demócrata Independiente",
     "district": 27,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1257",
@@ -2398,10 +2398,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Andrea Jacqueline Macías Palma": {
-    "officialName": "Andrea Macías Palma",
+    "officialName": "ANDREA JACQUELINE MACÍAS PALMA",
     "party": "Partido Socialista",
     "district": 27,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1222",
@@ -2414,10 +2414,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "René Alinco Bustos": {
-    "officialName": "René Alinco Bustos",
+    "officialName": "RENÉ ALINCO BUSTOS",
     "party": "Independientes",
     "district": 27,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=803",
@@ -2430,10 +2430,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Alejandro Riquelme Ducci": {
-    "officialName": "Alejandro Riquelme Ducci",
+    "officialName": "ALEJANDRO GABRIEL RIQUELME DUCCI",
     "party": "Partido Republicano",
     "district": 28,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1245",
@@ -2446,10 +2446,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Carlos Bianchi Chelech": {
-    "officialName": "Carlos Bianchi Chelech",
+    "officialName": "CARLOS BIANCHI CHELECH",
     "party": "Independientes",
     "district": 28,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1110",
@@ -2462,10 +2462,10 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   },
   "Javiera Morales Alvarado": {
-    "officialName": "Javiera Morales Alvarado",
+    "officialName": "JAVIERA MORALES ALVARADO",
     "party": "Frente Amplio",
     "district": 28,
     "profileUrl": "https://www.camara.cl/diputados/detalle/biografia.aspx?prmId=1148",
@@ -2478,6 +2478,6 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-11-27"
+    "politicalUpdated": "2026-12-02"
   }
 };
