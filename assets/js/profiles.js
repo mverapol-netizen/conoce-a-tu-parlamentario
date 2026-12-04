@@ -14,7 +14,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Luis Malla Valenzuela": {
     "officialName": "LUIS MALLA VALENZUELA",
@@ -30,7 +30,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Liberal de Chile",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Stephanie Jéldrez Ortíz": {
     "officialName": "STEPHANIE JÉLDREZ ORTIZ",
@@ -46,7 +46,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Álvaro Jofré Cáceres": {
     "officialName": "ALVARO ARTURO JOFRÉ CACERES",
@@ -62,7 +62,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carlos Carvajal Gallardo": {
     "officialName": "CARLOS JOSÉ CARVAJAL GALLARDO",
@@ -78,7 +78,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ximena Naranjo Pinto": {
     "officialName": "XIMENA ANDREA NARANJO PINTO",
@@ -94,7 +94,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carlo Arqueros Pizarro": {
     "officialName": "CARLO ALEJANDRO ANTONIO ARQUEROS PIZARRO",
@@ -110,7 +110,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Fabián Ossandón Briceño": {
     "officialName": "FABIÁN MAURICIO OSSANDÓN BRICEÑO",
@@ -126,7 +126,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jaime Araya Guerrero": {
     "officialName": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
@@ -142,7 +142,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Marcela Hernando Pérez": {
     "officialName": "MARCELA HERNANDO PÉREZ",
@@ -158,7 +158,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Radical de Chile",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Sebastián Videla Castillo": {
     "officialName": "SEBASTIÁN VIDELA CASTILLO",
@@ -174,7 +174,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristián Tapia Ramos": {
     "officialName": "CRISTIÁN TAPIA RAMOS",
@@ -190,7 +190,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ignacio Urcullú Clement-Lund": {
     "officialName": "IGNACIO JOSÉ URCULLÚ CLÈMENT-LUND",
@@ -206,7 +206,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jaime Mulet Martínez": {
     "officialName": "JAIME MULET MARTÍNEZ",
@@ -222,7 +222,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Federación Regionalista Verde Social",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Juan Santana Castillo": {
     "officialName": "JUAN SANTANA CASTILLO",
@@ -238,7 +238,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Paula Olmos Contreras": {
     "officialName": "PAULA ANDREA OLMOS CONTRERAS",
@@ -254,7 +254,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Bernardo Salinas Maya": {
     "officialName": "BERNARDO ANTONIO SALINAS MAYA",
@@ -270,7 +270,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carolina Tello Rojas": {
     "officialName": "CAROLINA TELLO ROJAS",
@@ -286,7 +286,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Daniel Manouchehri Lobos": {
     "officialName": "DANIEL MANOUCHEHRI LOBOS",
@@ -302,7 +302,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Eileen Urqueta Rojas": {
     "officialName": "EILEEN PATRICIA URQUETA ROJAS",
@@ -318,7 +318,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Erich Grohs Marín": {
     "officialName": "ERICH CHRIST GROHS MARÍN",
@@ -334,7 +334,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Marco Sulantay Olivares": {
     "officialName": "MARCO ANTONIO SULANTAY OLIVARES",
@@ -350,7 +350,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Nathalie Castillo Rojas": {
     "officialName": "IRENE NATHALIE CASTILLO ROJAS",
@@ -366,7 +366,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Benjamín Lorca Inzunza": {
     "officialName": "BENJAMÍN ISRAEL LORCA INZUNZA",
@@ -382,7 +382,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Chiara Barchiesi Chávez": {
     "officialName": "CHIARA BARCHIESI CHÁVEZ",
@@ -398,7 +398,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristian Mella Andaur": {
     "officialName": "CRISTIAN ANDRÉS MELLA ANDAUR",
@@ -414,7 +414,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Javier Olivares Avendaño": {
     "officialName": "JAVIER IGNACIO OLIVARES AVENDAÑO",
@@ -430,7 +430,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Luis Pardo Sáinz": {
     "officialName": "LUIS PARDO SÁINZ",
@@ -446,7 +446,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "María Francisca Bello Campos": {
     "officialName": "MARIA FRANCISCA BELLO CAMPOS",
@@ -462,7 +462,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Nelson Venegas Salazar": {
     "officialName": "NELSON VENEGAS SALAZAR",
@@ -478,7 +478,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Sofía González Cortés": {
     "officialName": "SOFÍA ALEJANDRA GONZÁLEZ CORTÉS",
@@ -494,7 +494,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Andrés Celis Montt": {
     "officialName": "ANDRÉS CELIS MONTT",
@@ -510,7 +510,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Hotuiti Teao Drago": {
     "officialName": "HOTUITI TEAO DRAGO",
@@ -526,7 +526,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jaime Bassa Mercado": {
     "officialName": "JAIME ANDRÉS BASSA MERCADO",
@@ -542,7 +542,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jorge Brito Hasbún": {
     "officialName": "JORGE BRITO HASBÚN",
@@ -558,7 +558,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Juan Marcelo Valenzuela Henríquez": {
     "officialName": "JUAN MARCELO VALENZUELA HENRIQUEZ",
@@ -574,7 +574,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Luis Alberto Cuello Peña y Lillo": {
     "officialName": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
@@ -590,7 +590,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Luis Fernando Sánchez Ossa": {
     "officialName": "LUIS SÁNCHEZ OSSA",
@@ -606,7 +606,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Sebastián Zamora Soto": {
     "officialName": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
@@ -622,7 +622,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Agustín Matías Romero Leiva": {
     "officialName": "AGUSTÍN ROMERO LEIVA",
@@ -638,7 +638,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristián Contreras Radovic": {
     "officialName": "CRISTIAN ALEJANDRO CONTRERAS RADOVIC",
@@ -654,7 +654,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Enrique Bassaletti Riess": {
     "officialName": "ENRIQUE ALEJANDRO BASSALETTI RIESS",
@@ -670,7 +670,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Gustavo Gatica Villarroel": {
     "officialName": "GUSTAVO ADOLFO GATICA VILLARROEL",
@@ -686,7 +686,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Marcos Barraza Gómez": {
     "officialName": "MARCOS PATRICIO BARRAZA GOMEZ",
@@ -702,7 +702,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Mario Olavarría Rodríguez": {
     "officialName": "MARIO ANTONIO OLAVARRÍA RODRÍGUEZ",
@@ -718,7 +718,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Pier Karlezi Hazleby": {
     "officialName": "PIER GIUSEPPE KARLEZI HAZLEBY",
@@ -734,7 +734,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Tatiana Urrutia Herrera": {
     "officialName": "TATIANA KARINA URRUTIA HERRERA",
@@ -750,7 +750,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Boris Barrera Moreno": {
     "officialName": "BORIS BARRERA MORENO",
@@ -766,7 +766,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carlos Cuadrado Prats": {
     "officialName": "CARLOS CÉSAR LUIS CUADRADO PRATS",
@@ -782,7 +782,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "César Valenzuela Maass": {
     "officialName": "CÉSAR IGNACIO VALENZUELA MAASS",
@@ -798,7 +798,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Guillermo Ramírez Diez": {
     "officialName": "GUILLERMO RAMÍREZ DIEZ",
@@ -814,7 +814,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Javiera Rodríguez Pascual": {
     "officialName": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
@@ -830,7 +830,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "José Carlos Meza Pereira": {
     "officialName": "JOSE CARLOS MEZA PEREIRA",
@@ -846,7 +846,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Tamara Ramírez Ramírez": {
     "officialName": "TAMARA ALEJANDRA RAMÍREZ RAMÍREZ",
@@ -862,7 +862,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Emilia Schneider Videla": {
     "officialName": "EMILIA SCHNEIDER VIDELA",
@@ -878,7 +878,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Francisco Orrego Gutiérrez": {
     "officialName": "FRANCISCO JAVIER ORREGO GUTIÉRREZ",
@@ -894,7 +894,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Gonzalo Winter Etcheberry": {
     "officialName": "GONZALO WINTER ETCHEBERRY",
@@ -910,7 +910,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Hans Marowski Cuevas": {
     "officialName": "HANS ALBERTO MAROWSKI CUEVAS",
@@ -926,7 +926,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Irací Hassler Jacob": {
     "officialName": "IRACÍ LUIZA HASSLER JACOB",
@@ -942,7 +942,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jorge Alessandri Vergara": {
     "officialName": "JORGE ALESSANDRI VERGARA",
@@ -958,7 +958,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "José Antonio Kast Adriasola": {
     "officialName": "JOSÉ ANTONIO KAST ADRIASOLA",
@@ -974,7 +974,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Lorena Fries Monleón": {
     "officialName": "LORENA FRIES MONLEÓN",
@@ -990,7 +990,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Catalina Del Real Mihovilovic": {
     "officialName": "CATALINA DEL REAL MIHOVILOVIC",
@@ -1006,7 +1006,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Claudia Mora Vega": {
     "officialName": "CLAUDIA PATRICIA MORA VEGA",
@@ -1022,7 +1022,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Constanza Hube Portus": {
     "officialName": "CONSTANZA VERÓNICA HUBE PORTUS",
@@ -1038,7 +1038,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Constanza Schonhaut Soto": {
     "officialName": "CONSTANZA GABRIELA SCHONHAUT SOTO",
@@ -1054,7 +1054,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristián Araya Lerdo de Tejada": {
     "officialName": "CRISTIÁN ARAYA LERDO DE TEJADA",
@@ -1070,7 +1070,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Diego Schalper Sepúlveda": {
     "officialName": "DIEGO SCHALPER SEPÚLVEDA",
@@ -1086,7 +1086,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Álvaro Carter Fernández": {
     "officialName": "ÁLVARO CARTER FERNÁNDEZ",
@@ -1102,7 +1102,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ana María Gazmuri Vieira": {
     "officialName": "ANA MARÍA GAZMURI VIEIRA",
@@ -1118,7 +1118,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Acción Humanista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Daniela Serrano Salazar": {
     "officialName": "DANIELA SERRANO SALAZAR",
@@ -1134,7 +1134,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Macarena Santelices Cañas": {
     "officialName": "MACARENA EUGENIA SANTELICES CAÑAS",
@@ -1150,7 +1150,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Pamela Jiles Moreno": {
     "officialName": "PAMELA JILES MORENO",
@@ -1166,7 +1166,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ximena Ossandón Irarrázabal": {
     "officialName": "XIMENA OSSANDÓN IRARRÁZABAL",
@@ -1182,7 +1182,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Zandra Parisi Fernández": {
     "officialName": "ZANDRA ESTHER PARISI FERNÁNDEZ",
@@ -1198,7 +1198,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Eduardo Durán Salinas": {
     "officialName": "EDUARDO DURÁN SALINAS",
@@ -1214,7 +1214,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Felipe Ross Correa": {
     "officialName": "FELIPE ROSS CORREA",
@@ -1230,7 +1230,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Gael Yeomans Araya": {
     "officialName": "GAEL YEOMANS ARAYA",
@@ -1246,7 +1246,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Lorena Pizarro Sierra": {
     "officialName": "LORENA PIZARRO SIERRA",
@@ -1262,7 +1262,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Comunista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Valentina Becerra Peña": {
     "officialName": "VALENTINA JULIET BECERRA PEÑA",
@@ -1278,7 +1278,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Diego Vergara Rodríguez": {
     "officialName": "DIEGO ALFONSO VERGARA RODRÍGUEZ",
@@ -1294,7 +1294,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ignacio Achurra Díaz": {
     "officialName": "IGNACIO JAIME ACHURRA DIAZ",
@@ -1310,7 +1310,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jaime Coloma Álamos": {
     "officialName": "JAIME COLOMA ÁLAMOS",
@@ -1326,7 +1326,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Juan Irarrázaval Rossel": {
     "officialName": "JUAN IRARRÁZAVAL ROSSEL",
@@ -1342,7 +1342,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Marisela Santibáñez Novoa": {
     "officialName": "MARISELA SANTIBÁÑEZ NOVOA",
@@ -1358,7 +1358,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Raúl Leiva Carvajal": {
     "officialName": "RAÚL LEIVA CARVAJAL",
@@ -1374,7 +1374,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Fernando Ugarte Tejeda": {
     "officialName": "FERNANDO UGARTE TEJEDA",
@@ -1390,7 +1390,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Fernando Zamorano Peralta": {
     "officialName": "FERNANDO JORGE ZAMORANO PERALTA",
@@ -1406,7 +1406,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Natalia Romero Talguia": {
     "officialName": "NATALIA ANGELICA ROMERO TALGUIA",
@@ -1422,7 +1422,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Raúl Soto Mardones": {
     "officialName": "RAÚL SOTO MARDONES",
@@ -1438,7 +1438,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Valentina Cáceres Monsalve": {
     "officialName": "VALENTINA BELÉN CÁCERES MONSÁLVEZ",
@@ -1454,7 +1454,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carolina Cucumides Calderón": {
     "officialName": "CAROLINA ELSA ICELA CUCUMIDES CALDERÓN",
@@ -1470,7 +1470,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Félix Bugueño Sotelo": {
     "officialName": "FELIX ELLIOT BUGUEÑO SOTELO",
@@ -1486,7 +1486,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ricardo Neumann Bertin": {
     "officialName": "RICARDO ANDRÉS NEUMANN BERTÍN",
@@ -1502,7 +1502,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Sebastián Cristoffanini Jaraquemada": {
     "officialName": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
@@ -1518,7 +1518,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Benjamín Moreno Bascur": {
     "officialName": "BENJAMÍN MORENO BASCUR",
@@ -1534,7 +1534,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Germán Verdugo Soto": {
     "officialName": "Germán Verdugo Soto",
@@ -1550,7 +1550,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Guillermo Valdés Carmona": {
     "officialName": "GUILLERMO VICTORIANO VALDÉS CARMONA",
@@ -1566,7 +1566,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Javier Muñoz Riquelme": {
     "officialName": "JAVIER ANTONIO MUÑOZ RIQUELME",
@@ -1582,7 +1582,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Jorge Guzmán Zepeda": {
     "officialName": "JORGE GUZMÁN ZEPEDA",
@@ -1598,7 +1598,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Evolución Política",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Priscilla Castillo Gerli": {
     "officialName": "PRISCILLA ELENA CASTILLO GERLI",
@@ -1614,7 +1614,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Roberto Celedón Fernández": {
     "officialName": "Roberto Celedón Fernández",
@@ -1630,7 +1630,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Consuelo Veloso Ávila": {
     "officialName": "CONSUELO VELOSO ÁVILA",
@@ -1646,7 +1646,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristian Menchaca Pinochet": {
     "officialName": "CRISTIAN ENRIQUE MENCHACA PINOCHET",
@@ -1662,7 +1662,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Daniel Bustos Leal": {
     "officialName": "DANIEL EDUARDO BUSTOS LEAL",
@@ -1678,7 +1678,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Rodrigo Ramírez Parra": {
     "officialName": "RODRIGO ALBERTO RAMÍREZ PARRA",
@@ -1694,7 +1694,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carlos Chandía Alarcón": {
     "officialName": "CARLOS LUIS CHANDÍA ALARCÓN",
@@ -1710,7 +1710,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristóbal Martínez Ramírez": {
     "officialName": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
@@ -1726,7 +1726,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Felipe Camaño Cárdenas": {
     "officialName": "FELIPE CAMAÑO CÁRDENAS",
@@ -1742,7 +1742,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Francisco Crisóstomo Llanos": {
     "officialName": "FRANCISCO JAVIER CRISÓSTOMO LLANOS",
@@ -1758,7 +1758,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Sara Concha Smith": {
     "officialName": "SARA CONCHA SMITH",
@@ -1774,7 +1774,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Cristiano de Chile",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Álvaro Andrés Ortiz Vera": {
     "officialName": "ÁLVARO ÁNDRÉS ORTIZ VERA",
@@ -1790,7 +1790,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Francesca Muñoz González": {
     "officialName": "FRANCESCA MUÑOZ GONZÁLEZ",
@@ -1806,7 +1806,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Cristiano de Chile",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "José Antonio Rivas Villalobos": {
     "officialName": "JOSÉ ANTONIO RIVAS VILLALOBOS",
@@ -1822,7 +1822,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Marlene Pérez Cartes": {
     "officialName": "MARLENE PÉREZ CARTES",
@@ -1838,7 +1838,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Patricio Briones Moller": {
     "officialName": "PATRICIO ANTONIO BRIONES MOLLER",
@@ -1854,7 +1854,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Paz Charpentier Rajcevich": {
     "officialName": "PAZ CHARPENTIER RAJCEVICH",
@@ -1870,7 +1870,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Roberto Arroyo Muñoz": {
     "officialName": "ROBERTO ARROYO MUÑOZ",
@@ -1886,7 +1886,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Sergio Bobadilla Muñoz": {
     "officialName": "SERGIO BOBADILLA MUÑOZ",
@@ -1902,7 +1902,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristóbal Urruticoechea Ríos": {
     "officialName": "CRISTÓBAL URRUTICOECHEA RÍOS",
@@ -1918,7 +1918,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Flor Weisse Novoa": {
     "officialName": "FLOR WEISSE NOVOA",
@@ -1934,7 +1934,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Joanna Pérez Olea": {
     "officialName": "JOANNA PÉREZ OLEA",
@@ -1950,7 +1950,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Demócratas Chile",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Lilian Betancurt Delgado": {
     "officialName": "LILIAN ALEJANDRA BETANCURT DELGADO",
@@ -1966,7 +1966,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Patricio Pinilla Valencia": {
     "officialName": "PATRICIO ALFONSO PINILLA VALENCIA",
@@ -1982,7 +1982,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Andrea Parra Sauterel": {
     "officialName": "ANDREA PARRA SAUTEREL",
@@ -1998,7 +1998,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Por la Democracia",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Eduardo Cretton Rebolledo": {
     "officialName": "EDUARDO ANDRÉS CRETTON REBOLLEDO",
@@ -2014,7 +2014,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Gloria Naveillan Arriagada": {
     "officialName": "GLORIA NAVEILLAN ARRIAGADA",
@@ -2030,7 +2030,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Juan Beltrán Silva": {
     "officialName": "JUAN CARLOS BELTRAN SILVA",
@@ -2046,7 +2046,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Cristian Neira Martínez": {
     "officialName": "CRISTIAN ANDRÉS NEIRA MARTÍNEZ",
@@ -2062,7 +2062,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Ericka Ñanco Vásquez": {
     "officialName": "COCA ERICKA ÑANCO VÁSQUEZ",
@@ -2078,7 +2078,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Flor Contreras Vivallo": {
     "officialName": "FLOR ROSSANY CONTRERAS VIVALLO",
@@ -2094,7 +2094,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "José Montalva Feuerhake": {
     "officialName": "JOSÉ FRANCISCO JUAN DIEGO MONTALVA FEUERHAKE",
@@ -2110,7 +2110,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Stephan Schubert Rubio": {
     "officialName": "STEPHAN SCHUBERT RUBIO",
@@ -2126,7 +2126,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Tomás Kast Sommerhoff": {
     "officialName": "TOMÁS WALTER RAFAEL KAST SOMMERHOFF",
@@ -2142,7 +2142,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Evolución Política",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Daniel Valenzuela Salazar": {
     "officialName": "DANIEL ELÍAS VALENZUELA SALAZAR",
@@ -2158,7 +2158,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Leandro Kunstmann Collado": {
     "officialName": "LEANDRO JORGE KUNSTMANN COLLADO",
@@ -2174,7 +2174,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Marcos Ilabaca Cerda": {
     "officialName": "MARCOS ILABACA CERDA",
@@ -2190,7 +2190,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Matías Fernández Hartwig": {
     "officialName": "MATÍAS JOSÉ FERNÁNDEZ HARTWIG",
@@ -2206,7 +2206,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Omar Sabat Guzmán": {
     "officialName": "OMAR RASHID SABAT GUZMÁN",
@@ -2222,7 +2222,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "René Manuel García García": {
     "officialName": "RENÉ MANUEL GARCÍA GARCÍA",
@@ -2238,7 +2238,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Daniel Lilayu Vivanco": {
     "officialName": "DANIEL LILAYU VIVANCO",
@@ -2254,7 +2254,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Emilia Nuyado Ancapichún": {
     "officialName": "EMILIA NUYADO ANCAPICHÚN",
@@ -2270,7 +2270,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Héctor Barría Angulo": {
     "officialName": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
@@ -2286,7 +2286,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Demócrata Cristiano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Paulina Muñoz Minte": {
     "officialName": "PAULINA ANDREA MUÑOZ MINTE",
@@ -2302,7 +2302,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido Nacional Libertario",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Alejandro Bernales Maldonado": {
     "officialName": "ALEJANDRO BERNALES MALDONADO",
@@ -2318,7 +2318,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Liberal de Chile",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Alex Nahuelquín Nahuelquín": {
     "officialName": "ALEX MANUEL NAHUELQUIN NAHUELQUIN",
@@ -2334,7 +2334,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Partido de la Gente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Claudia Reyes Larenas": {
     "officialName": "CLAUDIA ELENA REYES LARENAS",
@@ -2350,7 +2350,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Héctor Ulloa Aguilera": {
     "officialName": "HÉCTOR ULLOA AGUILERA",
@@ -2366,7 +2366,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Mauro González Villaroel": {
     "officialName": "MAURO GONZÁLEZ VILLARROEL",
@@ -2382,7 +2382,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Renovación Nacional",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Alejandra Valdebenito Torres": {
     "officialName": "ALEJANDRA VALDEBENITO TORRES",
@@ -2398,7 +2398,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Unión Demócrata Independiente",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Andrea Jacqueline Macías Palma": {
     "officialName": "ANDREA JACQUELINE MACÍAS PALMA",
@@ -2414,7 +2414,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Partido Socialista",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "René Alinco Bustos": {
     "officialName": "RENÉ ALINCO BUSTOS",
@@ -2430,7 +2430,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Alejandro Riquelme Ducci": {
     "officialName": "ALEJANDRO GABRIEL RIQUELME DUCCI",
@@ -2446,7 +2446,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oficialismo",
     "affiliationLabel": "Partido Republicano",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Carlos Bianchi Chelech": {
     "officialName": "CARLOS BIANCHI CHELECH",
@@ -2462,7 +2462,7 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "no_alineado",
     "affiliationLabel": "Independiente en Bancada por confirmar",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   },
   "Javiera Morales Alvarado": {
     "officialName": "JAVIERA MORALES ALVARADO",
@@ -2478,6 +2478,6 @@ window.PROFILES = {
     "caucus": "Bancada por confirmar",
     "alignment": "oposicion",
     "affiliationLabel": "Frente Amplio",
-    "politicalUpdated": "2026-12-02"
+    "politicalUpdated": "2026-12-04"
   }
 };

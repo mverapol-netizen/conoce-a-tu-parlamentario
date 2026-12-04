@@ -1,9 +1,9 @@
 {
-  "generated_for": "2026-11-27",
+  "generated_for": "2026-12-04",
   "deputies": 155,
-  "history_intervals": 316,
+  "history_intervals": 317,
   "documented_manual_events": 4,
-  "detected_weekly_snapshot_events": 157,
+  "detected_weekly_snapshot_events": 158,
   "party_term_start_high_confidence": 26,
   "party_term_start_medium_confidence": 129,
   "party_term_start_provisional": 0,
@@ -12,20 +12,20 @@
   "caucus_term_start_provisional": 0,
   "party_interval_confidence_counts": {
     "high": 56,
-    "medium": 260
+    "medium": 261
   },
   "caucus_interval_confidence_counts": {
-    "medium": 180,
+    "medium": 181,
     "high": 136
   },
   "overall_interval_confidence_counts": {
-    "medium": 310,
+    "medium": 311,
     "high": 6
   },
   "official_snapshot_conflicts": [
     {
       "deputy_id": "1102",
-      "deputy_name": "Roberto Arroyo Muñoz",
+      "deputy_name": "ROBERTO ARROYO MUÑOZ",
       "detail": "party: Cámara=Independientes / historial=Partido de la Gente"
     }
   ],
