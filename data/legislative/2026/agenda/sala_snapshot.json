@@ -8,9 +8,9 @@
     ],
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx?op=retornarSesionesXLegislatura"
   },
-  "generated_at": "2026-12-22T14:56:41.901885-03:00",
+  "generated_at": "2026-12-23T14:52:24.268120-03:00",
   "timezone": "America/Santiago",
-  "local_date": "2026-12-22",
+  "local_date": "2026-12-23",
   "legislature": {
     "id": "58",
     "number": "374",
@@ -20,12 +20,49 @@
     "type_code": "3"
   },
   "counts": {
-    "sessions_returned_legislature": 114,
-    "today": 3,
+    "sessions_returned_legislature": 115,
+    "today": 1,
     "upcoming_shown": 1,
     "recent_shown": 4
   },
   "today": [
+    {
+      "session_id": "4869",
+      "number": "111",
+      "start": "2026-12-23T10:02:43-03:00",
+      "end": "2026-12-23T12:37:44-03:00",
+      "local_date": "2026-12-23",
+      "state": "Celebrada",
+      "state_code": "1",
+      "type": "Ordinaria",
+      "type_code": "1"
+    }
+  ],
+  "upcoming": [
+    {
+      "session_id": "4872",
+      "number": "112",
+      "start": "2027-01-04T17:00:34-03:00",
+      "end": "2027-01-04T19:00:34-03:00",
+      "local_date": "2027-01-04",
+      "state": "Citada",
+      "state_code": "0",
+      "type": "Ordinaria",
+      "type_code": "1"
+    }
+  ],
+  "recent": [
+    {
+      "session_id": "4867",
+      "number": "107",
+      "start": "2026-12-21T17:00:00-03:00",
+      "end": "2026-12-21T20:02:23-03:00",
+      "local_date": "2026-12-21",
+      "state": "Celebrada",
+      "state_code": "1",
+      "type": "Ordinaria",
+      "type_code": "1"
+    },
     {
       "session_id": "4868",
       "number": "108",
@@ -40,83 +77,24 @@
     {
       "session_id": "4871",
       "number": "109",
-      "start": "2026-12-22T16:30:00-03:00",
-      "end": "2026-12-22T17:30:00-03:00",
+      "start": "2026-12-22T16:32:11-03:00",
+      "end": "2026-12-22T17:41:11-03:00",
       "local_date": "2026-12-22",
-      "state": "Citada",
-      "state_code": "0",
+      "state": "Celebrada",
+      "state_code": "1",
       "type": "Especial",
       "type_code": "2"
     },
     {
       "session_id": "4870",
       "number": "110",
-      "start": "2026-12-22T19:00:00-03:00",
-      "end": "2026-12-22T21:00:00-03:00",
+      "start": "2026-12-22T19:00:36-03:00",
+      "end": "2026-12-22T21:32:08-03:00",
       "local_date": "2026-12-22",
-      "state": "Citada",
-      "state_code": "0",
-      "type": "Especial",
-      "type_code": "2"
-    }
-  ],
-  "upcoming": [
-    {
-      "session_id": "4869",
-      "number": "111",
-      "start": "2026-12-23T10:00:00-03:00",
-      "end": "2026-12-23T12:30:00-03:00",
-      "local_date": "2026-12-23",
-      "state": "Citada",
-      "state_code": "0",
-      "type": "Ordinaria",
-      "type_code": "1"
-    }
-  ],
-  "recent": [
-    {
-      "session_id": "4864",
-      "number": "104",
-      "start": "2026-12-15T10:03:55-03:00",
-      "end": "2026-12-15T13:44:28-03:00",
-      "local_date": "2026-12-15",
-      "state": "Celebrada",
-      "state_code": "1",
-      "type": "Ordinaria",
-      "type_code": "1"
-    },
-    {
-      "session_id": "4865",
-      "number": "105",
-      "start": "2026-12-15T19:02:44-03:00",
-      "end": "2026-12-15T20:21:15-03:00",
-      "local_date": "2026-12-15",
       "state": "Celebrada",
       "state_code": "1",
       "type": "Especial",
       "type_code": "2"
-    },
-    {
-      "session_id": "4866",
-      "number": "106",
-      "start": "2026-12-16T10:01:38-03:00",
-      "end": "2026-12-16T13:50:41-03:00",
-      "local_date": "2026-12-16",
-      "state": "Celebrada",
-      "state_code": "1",
-      "type": "Ordinaria",
-      "type_code": "1"
-    },
-    {
-      "session_id": "4867",
-      "number": "107",
-      "start": "2026-12-21T17:00:00-03:00",
-      "end": "2026-12-21T20:02:23-03:00",
-      "local_date": "2026-12-21",
-      "state": "Celebrada",
-      "state_code": "1",
-      "type": "Ordinaria",
-      "type_code": "1"
     }
   ],
   "window": [
@@ -145,31 +123,42 @@
     {
       "session_id": "4871",
       "number": "109",
-      "start": "2026-12-22T16:30:00-03:00",
-      "end": "2026-12-22T17:30:00-03:00",
+      "start": "2026-12-22T16:32:11-03:00",
+      "end": "2026-12-22T17:41:11-03:00",
       "local_date": "2026-12-22",
-      "state": "Citada",
-      "state_code": "0",
+      "state": "Celebrada",
+      "state_code": "1",
       "type": "Especial",
       "type_code": "2"
     },
     {
       "session_id": "4870",
       "number": "110",
-      "start": "2026-12-22T19:00:00-03:00",
-      "end": "2026-12-22T21:00:00-03:00",
+      "start": "2026-12-22T19:00:36-03:00",
+      "end": "2026-12-22T21:32:08-03:00",
       "local_date": "2026-12-22",
-      "state": "Citada",
-      "state_code": "0",
+      "state": "Celebrada",
+      "state_code": "1",
       "type": "Especial",
       "type_code": "2"
     },
     {
       "session_id": "4869",
       "number": "111",
-      "start": "2026-12-23T10:00:00-03:00",
-      "end": "2026-12-23T12:30:00-03:00",
+      "start": "2026-12-23T10:02:43-03:00",
+      "end": "2026-12-23T12:37:44-03:00",
       "local_date": "2026-12-23",
+      "state": "Celebrada",
+      "state_code": "1",
+      "type": "Ordinaria",
+      "type_code": "1"
+    },
+    {
+      "session_id": "4872",
+      "number": "112",
+      "start": "2027-01-04T17:00:34-03:00",
+      "end": "2027-01-04T19:00:34-03:00",
+      "local_date": "2027-01-04",
       "state": "Citada",
       "state_code": "0",
       "type": "Ordinaria",
