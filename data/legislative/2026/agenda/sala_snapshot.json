@@ -8,9 +8,9 @@
     ],
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx?op=retornarSesionesXLegislatura"
   },
-  "generated_at": "2026-12-23T14:52:24.268120-03:00",
+  "generated_at": "2026-12-24T14:41:17.814935-03:00",
   "timezone": "America/Santiago",
-  "local_date": "2026-12-23",
+  "local_date": "2026-12-24",
   "legislature": {
     "id": "58",
     "number": "374",
@@ -21,23 +21,11 @@
   },
   "counts": {
     "sessions_returned_legislature": 115,
-    "today": 1,
+    "today": 0,
     "upcoming_shown": 1,
     "recent_shown": 4
   },
-  "today": [
-    {
-      "session_id": "4869",
-      "number": "111",
-      "start": "2026-12-23T10:02:43-03:00",
-      "end": "2026-12-23T12:37:44-03:00",
-      "local_date": "2026-12-23",
-      "state": "Celebrada",
-      "state_code": "1",
-      "type": "Ordinaria",
-      "type_code": "1"
-    }
-  ],
+  "today": [],
   "upcoming": [
     {
       "session_id": "4872",
@@ -52,17 +40,6 @@
     }
   ],
   "recent": [
-    {
-      "session_id": "4867",
-      "number": "107",
-      "start": "2026-12-21T17:00:00-03:00",
-      "end": "2026-12-21T20:02:23-03:00",
-      "local_date": "2026-12-21",
-      "state": "Celebrada",
-      "state_code": "1",
-      "type": "Ordinaria",
-      "type_code": "1"
-    },
     {
       "session_id": "4868",
       "number": "108",
@@ -95,20 +72,20 @@
       "state_code": "1",
       "type": "Especial",
       "type_code": "2"
-    }
-  ],
-  "window": [
+    },
     {
-      "session_id": "4867",
-      "number": "107",
-      "start": "2026-12-21T17:00:00-03:00",
-      "end": "2026-12-21T20:02:23-03:00",
-      "local_date": "2026-12-21",
+      "session_id": "4869",
+      "number": "111",
+      "start": "2026-12-23T10:02:43-03:00",
+      "end": "2026-12-23T12:37:44-03:00",
+      "local_date": "2026-12-23",
       "state": "Celebrada",
       "state_code": "1",
       "type": "Ordinaria",
       "type_code": "1"
-    },
+    }
+  ],
+  "window": [
     {
       "session_id": "4868",
       "number": "108",
