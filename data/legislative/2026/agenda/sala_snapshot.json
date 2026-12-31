@@ -8,9 +8,9 @@
     ],
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx?op=retornarSesionesXLegislatura"
   },
-  "generated_at": "2026-12-30T20:15:55.979694-03:00",
+  "generated_at": "2026-12-31T15:39:37.020903-03:00",
   "timezone": "America/Santiago",
-  "local_date": "2026-12-30",
+  "local_date": "2026-12-31",
   "legislature": {
     "id": "58",
     "number": "374",
